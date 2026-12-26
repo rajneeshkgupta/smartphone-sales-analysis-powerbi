@@ -1,58 +1,45 @@
-Mobile Sales Analysis Dashboard | Power BI
+**Mobile Sales Analysis Dashboard | Power BI**
 Project Overview
-
 This project presents an interactive mobile Sales Analysis Dashboard developed using Microsoft Power BI.
-
 The dashboard provides insights into mobile phone sales performance, customer ratings, transactions, payment methods, and monthly sales trends.
-
 It helps analyze business performance across different cities, mobile models, brands, and payment categories.
 
 Dashboard Preview
-
 mobile Sales Dashboard
-
 Key Performance Indicators (KPIs)
-
+-----
 The dashboard highlights the following business metrics:
-
 Total Sales: 769M
 Total Quantity: 19K
 Total Transactions: 4K
 Average: 40K
+------
 Dashboard Features
-
 1. Sales by City
-
 Visualizes the geographical distribution of mobile sales across different cities.
 
 2. Quantity by Month
-
 Displays monthly sales quantity trends from January to December.
 
 3. Customer Ratings
-
 Analyzes customer ratings and their distribution across five rating levels.
 
 4. Transactions by Payment Method
-
 Shows transaction distribution across:
-
 UPI
 Debit Card
 Cash
 Credit Card
-5. Sales by Mobile Model
 
+
+6. Sales by Mobile Model
 Compares sales performance across different mobile models, including:
-
 iPhone SE
 OnePlus Nord
 Galaxy Note 20
 
 6. Brand Performance
-
 Provides a comparative overview of:
-
 Apple
 Samsung
 OnePlus
@@ -60,13 +47,10 @@ Vivo
 Xiaomi
 
 7. Sales by Day Name
-
 Visualizes sales performance across different days of the week.
 
 Interactive Filters
-
 The dashboard includes interactive slicers for:
-
 Mobile Model
 Payment Method
 Brand
@@ -97,7 +81,6 @@ mobile-sales-analysis-powerbi/
     └── Project_Description.md
 
 Key Insights
-
 The dashboard provides an overview of:
 
 Overall mobile sales performance.
@@ -123,4 +106,4 @@ Project Purpose
 
 This project demonstrates practical skills in business intelligence, data visualization, and interactive dashboard development using Microsoft Power BI.
 
-If you find this project useful, feel free to ⭐ the repository!
+
